@@ -1,1 +1,0 @@
-Function: The user places the cloth on the folding platform and starts the machine using a button or sensor. A microcontroller controls servo motors that move folding panels to fold the cloth from the sides and bottom. After folding is completed, a buzzer or LED alert notifies the user
